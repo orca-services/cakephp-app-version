@@ -16,6 +16,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Dependencies
 - mikey179/vfsstream installed in version 1.6.12
+- laminas/laminas-diactoros downgraded from 3.10.1 to 3.9.1 minor
 
 ### Fixed
 
