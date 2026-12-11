@@ -7,7 +7,6 @@ use AppVersion\Heartbeat\Sensor\AppVersion;
 use Cake\Chronos\Chronos;
 use Cake\Core\Configure;
 use Cake\TestSuite\TestCase;
-use OrcaServices\Heartbeat\Heartbeat\Sensor;
 use OrcaServices\Heartbeat\Heartbeat\Sensor\Config;
 use OrcaServices\Heartbeat\Heartbeat\Sensor\Severity;
 
@@ -39,7 +38,6 @@ class AppVersionTest extends TestCase
         $sensorConfig = new Config($sensorName, $sensorConfig);
         $sensorClassName = $sensorConfig->getClass();
 
-        /** @var Sensor $sensor */
         $sensor = new $sensorClassName($sensorConfig);
         $status = $sensor->getSensorStatus();
         static::assertEquals('App version', $status->name);
