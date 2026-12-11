@@ -5,6 +5,7 @@ namespace AppVersion\Heartbeat\Sensor;
 
 use Cake\Core\Configure;
 use OrcaServices\Heartbeat\Heartbeat\Sensor;
+use function Cake\I18n\__d;
 
 /**
  * App Version Sensor
