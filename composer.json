@@ -43,7 +43,8 @@
     },
     "require": {
         "php": "^8.2",
-        "cakephp/cakephp": "^5.3.6"
+        "cakephp/cakephp": "^5.3.6",
+        "orca-services/cakephp-heartbeat": "^4.1"
     },
     "require-dev": {
         "mikey179/vfsstream": "^1.6.12",

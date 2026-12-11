@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3aa46bb666ecb01e5438ab357c6ce6ab",
+    "content-hash": "1f682a5716a49810d6517d1b00606b7f",
     "packages": [
         {
             "name": "cakephp/cakephp",
@@ -437,6 +437,82 @@
             ],
             "time": "2026-03-19T18:52:39+00:00",
             "published-time": "2026-03-19T18:53:16+00:00"
+        },
+        {
+            "name": "orca-services/cakephp-heartbeat",
+            "version": "4.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/orca-services/cakephp-heartbeat.git",
+                "reference": "f39bb56421d2f9734bfa7d050de25a1c3f577636"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/orca-services/cakephp-heartbeat/zipball/f39bb56421d2f9734bfa7d050de25a1c3f577636",
+                "reference": "f39bb56421d2f9734bfa7d050de25a1c3f577636",
+                "shasum": ""
+            },
+            "require": {
+                "cakephp/cakephp": "^5.3.1",
+                "ext-json": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "cakephp/cakephp-codesniffer": "^5.2.1",
+                "cakephp/migrations": "^5.0",
+                "phpunit/phpunit": "^10.0"
+            },
+            "suggest": {
+                "cakephp/migrations": "Required to use the DBUpToDate sensor"
+            },
+            "type": "cakephp-plugin",
+            "autoload": {
+                "psr-4": {
+                    "OrcaServices\\Heartbeat\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Marc Würth",
+                    "email": "ravage@bluewin.ch",
+                    "homepage": "https://github.com/ravage84/",
+                    "role": "Lead developer"
+                },
+                {
+                    "name": "Fabian Arndt",
+                    "homepage": "https://github.com/neluxx",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Livia Scapin",
+                    "homepage": "https://github.com/liviascapin",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Other contributors",
+                    "homepage": "https://github.com/orca-services/cakephp-heartbeat/graphs/contributors",
+                    "role": "Contributors"
+                }
+            ],
+            "description": "A CakePHP plugin providing an application heartbeat status page with configurable sensors",
+            "homepage": "https://github.com/orca-services/cakephp-heartbeat",
+            "keywords": [
+                "cakephp",
+                "heartbeat",
+                "plugin",
+                "sensor",
+                "status"
+            ],
+            "support": {
+                "issues": "https://github.com/orca-services/cakephp-heartbeat/issues",
+                "source": "https://github.com/orca-services/cakephp-heartbeat"
+            },
+            "time": "2026-10-23T07:45:35+00:00",
+            "published-time": "2026-10-23T07:46:09+00:00"
         },
         {
             "name": "psr/clock",

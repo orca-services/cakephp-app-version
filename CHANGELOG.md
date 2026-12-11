@@ -10,13 +10,15 @@ This project adheres to [Semantic Versioning](http://semver.org/).
     - Version endpoint controller serving JSON, XML or HTML depending on the extension, e.g. `GET /app-version.json`
     - `bin/cake app_version` CLI command
     - `AppVersion::extractVersion()` to read the app version from a `VERSION` file
--  Added mikey179/vfsstream as dev dependency for testing purposes
+- Added mikey179/vfsstream as dev dependency for testing purposes
+- Added an AppVersion heartbeat sensor using the orca-services/cakephp-heartbeat plugin
 
 ### Changed
 
 ### Dependencies
 - mikey179/vfsstream installed in version 1.6.12
 - laminas/laminas-diactoros downgraded from 3.10.1 to 3.9.1 minor
+- orca-services/cakephp-heartbeat installed in version 4.1.0
 
 ### Fixed
 
