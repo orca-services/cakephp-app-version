@@ -5,6 +5,16 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ## [Unreleased](https://github.com/orca-services/cakephp-app-version)
 
 ### Added
+
+### Changed
+
+### Dependencies
+
+### Fixed
+
+## [1.1.0](https://github.com/orca-services/cakephp-app-version/releases/tag/1.1.0) - 2026-12-18
+
+### Added
 - More ways to expose the app version, all reading `App.version` [#18](https://github.com/orca-services/cakephp-app-version/issues/18):
     - `AppVersion` view helper with `get()`, `getUrlEncoded()` and `meta()`
     - Version endpoint controller serving JSON, XML or HTML depending on the extension, e.g. `GET /app-version.json`
@@ -13,14 +23,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 - Added mikey179/vfsstream as dev dependency for testing purposes
 - Added an AppVersion heartbeat sensor using the orca-services/cakephp-heartbeat plugin
 
-### Changed
-
 ### Dependencies
 - mikey179/vfsstream installed in version 1.6.12
 - laminas/laminas-diactoros downgraded from 3.10.1 to 3.9.1 minor
 - orca-services/cakephp-heartbeat installed in version 4.1.0
-
-### Fixed
 
 ## [1.0.1](https://github.com/orca-services/cakephp-app-version/releases/tag/1.0.1) - 2026-06-25
 
